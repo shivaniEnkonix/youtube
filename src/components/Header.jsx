@@ -9,7 +9,7 @@ const Header = () => {
       <div className="grid grid-flow-col g-2 p-3 shadow-lg ">
         <div className="flex gap-3">
           <IconButton>
-            <MenuIcon />
+            <MenuIcon/>
           </IconButton>
 
           <img
